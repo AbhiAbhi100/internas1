@@ -1,0 +1,52 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* Left section - empty but responsive */
+.left-section {
+  flex: 1;
+  min-height: 200px;
+}
+
+/* Right section - contains the widgets */
+.right-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 720px;
+}
+
+/* Responsive design for laptop screens */
+@media (max-width: 1200px) {
+  .container {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left-section {
+    display: none;
+  }
+
+  .right-section {
+    max-width: 100%;
+  }
+}
